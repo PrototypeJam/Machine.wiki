@@ -10,6 +10,11 @@ Resources of interest to potential collaborators on developing a working prototy
 ## Existing MIT prototype projects:
 * https://github.com/LegalEntity/Machine/wiki/Important-Links-and-Resources
 * https://github.com/LegalEntity/Machine
+* Mini-Version of automate legal entity is MIT “automated loan fund” here: https://github.com/HumanDynamics/AutomatedLoanFund 
 
-## Mini-Version of automate legal entity is MIT “automated loan fund” here:
-* https://github.com/HumanDynamics/AutomatedLoanFund 
+# Graph Analytics
+
+* In relation to MIT "Computational Law" IAP project: https://law.mit.edu/Computational-Law-Course
+* Specifically, the DataVR module, see: http://datavr.xyz/
+* See: https://github.com/LegalAnalytics/PrototypeJam
+* Also see: https://permid.org also StarMine.com

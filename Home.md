@@ -5,7 +5,7 @@ Resources of interest to potential collaborators on developing a working prototy
 
 ## GAAP/XBRL/FIBO 
 * See: http://www.omg.org/hot-topics/finance.htm as Data Model for an “Automated Legal Entity Prototype” 
-* Can perhaps sponsor some courseware/research time on the topic in relation to “Computational Law Course” module on digital assets (CLE/creative commons module)
+* Can perhaps collaborate on or otherwise support some courseware/research time on the topic in relation to “Computational Law Course” module on digital assets (CLE/creative commons module)
 
 ## Existing MIT prototype projects:
 * https://github.com/LegalEntity/Machine/wiki/Important-Links-and-Resources

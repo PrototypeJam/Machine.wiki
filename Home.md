@@ -12,7 +12,7 @@ Resources of interest to potential collaborators on developing a working prototy
 * https://github.com/LegalEntity/Machine
 * Mini-Version of automate legal entity is MIT “automated loan fund” here: https://github.com/HumanDynamics/AutomatedLoanFund 
 
-# Graph Analytics
+# Business Analytics 
 
 * In relation to MIT "Computational Law" IAP project: https://law.mit.edu/Computational-Law-Course
 * Specifically, the DataVR module, see: http://datavr.xyz/

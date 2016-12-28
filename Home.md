@@ -1,0 +1,15 @@
+Welcome to the Machine wiki!
+
+
+Resources of interest to potential collaborators on developing a working prototype demonstrating HOW to actually treat data as “property” along following lines: 
+
+## GAAP/XBRL/FIBO 
+* See: http://www.omg.org/hot-topics/finance.htm as Data Model for an “Automated Legal Entity Prototype” 
+* Can perhaps sponsor some courseware/research time on the topic in relation to “Computational Law Course” module on digital assets (CLE/creative commons module)
+
+## Existing MIT prototype projects:
+* https://github.com/LegalEntity/Machine/wiki/Important-Links-and-Resources
+* https://github.com/LegalEntity/Machine
+
+## Mini-Version of automate legal entity is MIT “automated loan fund” here:
+* https://github.com/HumanDynamics/AutomatedLoanFund 
